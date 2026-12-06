@@ -1,7 +1,6 @@
 {
   "version": 2,
   "queue": [
-    "Why does your tummy make loud rumbling noises when you are hungry?",
     "Which is faster: the world's fastest animal or a super race car?",
     "Why do we get hiccups and how do we stop them?",
     "What would happen if you tried to land on Jupiter?",
@@ -21,7 +20,8 @@
     "Why do we get brain freeze when we eat ice cream fast?",
     "What would happen if the Moon suddenly disappeared?",
     "Why is snot green when you get a cold?",
-    "Do goldfish really only have a 3-second memory?"
+    "Do goldfish really only have a 3-second memory?",
+    "Why does your tummy make loud rumbling noises when you are hungry?"
   ],
   "old_ideas": [
     "How do fireflies make their bellies glow in the dark?",
